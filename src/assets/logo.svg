@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6366f1;stop-opacity:1" />
+    </linearGradient>
+    <filter id="logoShadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background rounded square with gradient -->
+  <rect x="8" y="8" width="48" height="48" rx="12" ry="12" fill="url(#logoGradient)" filter="url(#logoShadow)"/>
+  
+  <!-- Palette icon -->
+  <g transform="translate(32, 32)">
+    <!-- Palette circle -->
+    <circle cx="0" cy="0" r="14" fill="none" stroke="white" stroke-width="2"/>
+    
+    <!-- Color dots on palette -->
+    <circle cx="-6" cy="-8" r="2.5" fill="white"/>
+    <circle cx="6" cy="-8" r="2.5" fill="white"/>
+    <circle cx="-9" cy="2" r="2.5" fill="white"/>
+    <circle cx="9" cy="2" r="2.5" fill="white"/>
+    <circle cx="-6" cy="9" r="2.5" fill="white"/>
+    <circle cx="6" cy="9" r="2.5" fill="white"/>
+    
+    <!-- Thumb hole -->
+    <circle cx="0" cy="10" r="2" fill="white"/>
+  </g>
+</svg>
